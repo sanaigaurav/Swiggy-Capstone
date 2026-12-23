@@ -1,0 +1,7 @@
+To: Category Lead, Swiggy Restaurant Catalog
+From: Junior Analyst, Category Team
+Subject: Tier-1 Catalog Investment Recommendation — Top Three Cuisines
+
+The catalog team needs a defensible plan for where to onboard new restaurants across 1257 cleaned Tier-1 listings generating 480255 monthly orders. Raw extracts arrived with 45 exact duplicates, 109 blank ratings, 24 city spellings, and impossible values, and managers disagreed on whether premium listings or paired cuisines drove demand. Testing confirmed that Mid-tier listings average 433.1409 monthly orders versus 325.3695 for Premium (one-tailed Welch p = 0.0000), while Pizza (332.1134) versus Mughlai (332.2267) was inconclusive (p = 0.4979). Moreover, correlation does not prove onboarding will lift demand; cause unknown.
+
+We recommend prioritizing Biryani (score 0.8050, 590.3534 mean orders), South Indian (score 0.3730, 442.5410 mean orders), and Mughlai (score 0.2326, 332.2267 mean orders). Under alternative weights, only Biryani remains in the top three across all four sets, so Biryani warrants full rollout while South Indian and Mughlai should be conditional pilots—especially since Mughlai leads fourth-place Desserts (0.2063) by only 0.0263. Because this is a single monthly snapshot, seasonality or demand shifts could overturn the third pick. Next step: Category Lead to approve a 30-day pilot onboarding checklist for South Indian and Mughlai in Mid-tier INR segments by January 15, 2027.
