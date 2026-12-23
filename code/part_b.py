@@ -4,7 +4,7 @@ sys.path.insert(0, "code")
 
 import os
 import pandas as pd
-from helpers import welch_test, fmt
+from Swiggy_Capstone.helpers import welch_test, fmt
 from part_a import run_part_a
 
 
