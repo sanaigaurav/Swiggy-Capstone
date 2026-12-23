@@ -2,7 +2,7 @@ import sys
 sys.path.insert(0, ".")
 
 import os
-from helpers import load_csv, drop_exact_duplicates, count_distinct, fmt
+from Swiggy_Capstone.helpers import load_csv, drop_exact_duplicates, count_distinct, fmt
 
 TIER1_CITIES = {
     "Mumbai", "Delhi", "Bengaluru", "Hyderabad",
