@@ -39,6 +39,10 @@ restaurants_raw.csv rows = 1665
 sum of monthly_orders = 538485
 sum of price_for_two = 800700
 ```
+## Tools and libraries Used
+
+VS Code (IDE)
+numpy, pandas, scipy (libraries)
 
 ## Part A Cleaning Rules & Rationale
 
